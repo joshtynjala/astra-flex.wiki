@@ -1,12 +1,27 @@
 h2. Documentation
-  * [[Getting started articles by Yahoo!|http://developer.yahoo.com/flash/astra-flex/]]
-  * [[ActionScript 3 Class Reference by Yahoo!.|http://developer.yahoo.com/flash/astra-flex/classreference/]]
+  * [[Astra Flex ActionScript 3 Class Reference.|http://www.flextoolbox.com/components/astra-flex/2010-1/documentation/index.html]]
 
 h2. Examples
-  * [[AutoCompleteManager examples by Yahoo!|http://developer.yahoo.com/flash/astra-flex/autocompletemanager/examples.html]]
-  * [[ColorPlaneAndSliderPicker examples by Yahoo!|http://developer.yahoo.com/flash/astra-flex/colorplaneandsliderpicker/examples.html]]
-  * [[ColorSliderPicker examples by Yahoo!|http://developer.yahoo.com/flash/astra-flex/colorsliderpicker/examples.html]]
-  * [[DropDownColorPicker examples by Yahoo!|http://developer.yahoo.com/flash/astra-flex/dropdowncolorpicker/examples.html]]
-  * [[IPv4AddressInput examples by Yahoo!|http://developer.yahoo.com/flash/astra-flex/ipv4addressinput/examples.html]]
-  * [[TimeInput examples by Yahoo!|http://developer.yahoo.com/flash/astra-flex/timeinput/examples.html]]
-  * [[TimeStepper examples by Yahoo!|http://developer.yahoo.com/flash/astra-flex/timestepper/examples.html]]
+  * [[ColorPlaneAndSliderPicker Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/ColorPlaneAndSliderPickerExplorer/ColorPlaneAndSliderPickerExplorer.html]]
+  * [[ColorSliderPicker Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/ColorSliderPickerExplorer/ColorSliderPickerExplorer.html]]
+  * [[DropDownColorPicker Example|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/DropDownColorPickerExample/DropDownColorPickerExample.html]]
+  * [[IPv4AddressInput Example|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/IPv4AddressInputExample/IPv4AddressInputExample.html]]
+  * [[TimeInput Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/TimeInputExplorer/TimeInputExplorer.html]]
+  * [[TimeStepper Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/TimeStepperExplorer/TimeStepperExplorer.html]]
+
+h2. Older Content
+
+The following content relates to of Astra Flex 1.4, as released on the Yahoo! Developer Network
+
+h3. Documentation
+  * [[Getting Started articles|http://developer.yahoo.com/flash/astra-flex/]]
+  * [[Astra Flex 1.4 ActionScript 3 Class Reference.|http://developer.yahoo.com/flash/astra-flex/classreference/]]
+
+h3. Examples
+  * [[AutoCompleteManager examples|http://developer.yahoo.com/flash/astra-flex/autocompletemanager/examples.html]]
+  * [[ColorPlaneAndSliderPicker examples|http://developer.yahoo.com/flash/astra-flex/colorplaneandsliderpicker/examples.html]]
+  * [[ColorSliderPicker examples|http://developer.yahoo.com/flash/astra-flex/colorsliderpicker/examples.html]]
+  * [[DropDownColorPicker examples|http://developer.yahoo.com/flash/astra-flex/dropdowncolorpicker/examples.html]]
+  * [[IPv4AddressInput examples|http://developer.yahoo.com/flash/astra-flex/ipv4addressinput/examples.html]]
+  * [[TimeInput examples|http://developer.yahoo.com/flash/astra-flex/timeinput/examples.html]]
+  * [[TimeStepper examples|http://developer.yahoo.com/flash/astra-flex/timestepper/examples.html]]
