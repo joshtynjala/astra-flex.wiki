@@ -2,16 +2,16 @@ h2. Documentation
   * [[Astra Flex ActionScript 3 Class Reference.|http://www.flextoolbox.com/components/astra-flex/2010-1/documentation/index.html]]
 
 h2. Examples
-  * [[ColorPlaneAndSliderPicker Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/ColorPlaneAndSliderPickerExplorer/ColorPlaneAndSliderPickerExplorer.html]]
-  * [[ColorSliderPicker Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/ColorSliderPickerExplorer/ColorSliderPickerExplorer.html]]
-  * [[DropDownColorPicker Example|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/DropDownColorPickerExample/DropDownColorPickerExample.html]]
-  * [[IPv4AddressInput Example|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/IPv4AddressInputExample/IPv4AddressInputExample.html]]
-  * [[TimeInput Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/TimeInputExplorer/TimeInputExplorer.html]]
-  * [[TimeStepper Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/TimeStepperExplorer/TimeStepperExplorer.html]]
+  * [[ColorPlaneAndSliderPicker Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/ColorPlaneAndSliderPickerExplorer/ColorPlaneAndSliderPickerExplorer.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/ColorPlaneAndSliderPickerExplorer/ColorPlaneAndSliderPickerExplorer.mxml]])
+  * [[ColorSliderPicker Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/ColorSliderPickerExplorer/ColorSliderPickerExplorer.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/ColorSliderPickerExplorer/ColorSliderPickerExplorer.mxml]])
+  * [[DropDownColorPicker Example|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/DropDownColorPickerExample/DropDownColorPickerExample.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/DropDownColorPickerExample/DropDownColorPickerExample.mxml]])
+  * [[IPv4AddressInput Example|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/IPv4AddressInputExample/IPv4AddressInputExample.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/IPv4AddressInputExample/IPv4AddressInputExample.mxml]])
+  * [[TimeInput Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/TimeInputExplorer/TimeInputExplorer.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/TimeInputExplorer/TimeInputExplorer.mxml]])
+  * [[TimeStepper Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/TimeStepperExplorer/TimeStepperExplorer.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/TimeStepperExplorer/TimeStepperExplorer.mxml]])
 
 h2. Older Content
 
-The following content relates to of Astra Flex 1.4, as released on the Yahoo! Developer Network. It is included here because it may still be relevant.
+The following content relates to Astra Flex 1.4, as released on the Yahoo! Developer Network. It is included here because it may still be relevant.
 
 h3. Documentation
   * [[Getting Started articles|http://developer.yahoo.com/flash/astra-flex/]]
