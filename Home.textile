@@ -11,7 +11,7 @@ h2. Examples
 
 h2. Older Content
 
-The following content relates to of Astra Flex 1.4, as released on the Yahoo! Developer Network
+The following content relates to of Astra Flex 1.4, as released on the Yahoo! Developer Network. It is included here because it may still be relevant.
 
 h3. Documentation
   * [[Getting Started articles|http://developer.yahoo.com/flash/astra-flex/]]
