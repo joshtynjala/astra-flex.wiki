@@ -9,7 +9,7 @@ h2. Examples
   * [[TimeInput Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/TimeInputExplorer/TimeInputExplorer.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/TimeInputExplorer/TimeInputExplorer.mxml]])
   * [[TimeStepper Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/TimeStepperExplorer/TimeStepperExplorer.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/TimeStepperExplorer/TimeStepperExplorer.mxml]])
 
-h2. Older Content
+h2. Other Content
 
 The following content relates to Astra Flex 1.4, as released on the Yahoo! Developer Network. It is included here because it may still be relevant.
 
