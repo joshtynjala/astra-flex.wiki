@@ -4,7 +4,7 @@ Unlike previous releases of Astra Flex, there is a [[defaults.css file|http://he
 
 h2. Build Script
 
-You will find an Ant build script, named [[build.xmlhttps://github.com/joshtynjala/astra-flex/blob/master/build.xml]], at the root of the source tree along with two related files, [[sdk.properties|https://github.com/joshtynjala/astra-flex/blob/master/sdk.properties]] and [[build.properties|https://github.com/joshtynjala/astra-flex/blob/master/build.properties]]. sdk.properties defines file system paths for the Flex SDK used to build the SWC. build.properties defines project-specific variables, such as strings used in the build and non-SDK file system paths.
+You will find an Ant build script, named [[build.xml|https://github.com/joshtynjala/astra-flex/blob/master/build.xml]], at the root of the source tree along with two related files, [[sdk.properties|https://github.com/joshtynjala/astra-flex/blob/master/sdk.properties]] and [[build.properties|https://github.com/joshtynjala/astra-flex/blob/master/build.properties]]. sdk.properties defines file system paths for the Flex SDK used to build the SWC. build.properties defines project-specific variables, such as strings used in the build and non-SDK file system paths.
 
 To customize the location of the Flex SDK on your computer, you will need to create a file named sdk.local.properties. There, you can override the property @flexsdk.root@.
 
