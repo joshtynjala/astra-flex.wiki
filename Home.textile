@@ -1,5 +1,6 @@
 h2. Documentation
   * [[Astra Flex ActionScript 3 Class Reference.|http://www.flextoolbox.com/components/astra-flex/2010-1/documentation/index.html]]
+  * [[Building Astra Flex from Source|https://github.com/joshtynjala/astra-flex/wiki/Building-Astra-Flex-from-Source]]
 
 h2. Examples
   * [[ColorPlaneAndSliderPicker Explorer|http://www.flextoolbox.com/components/astra-flex/2010-1/examples/ColorPlaneAndSliderPickerExplorer/ColorPlaneAndSliderPickerExplorer.html]] ([[Source Code|http://github.com/joshtynjala/astra-flex/blob/master/examples/ColorPlaneAndSliderPickerExplorer/ColorPlaneAndSliderPickerExplorer.mxml]])
