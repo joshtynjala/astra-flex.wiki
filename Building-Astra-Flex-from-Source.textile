@@ -1,6 +1,6 @@
 If you've made any changes to the Astra Flex source code, you should create your own SWC rather than using the source code directly with a Flex application. If you simply need a pre-build SWC, grab the most recent zip file from the [[Astra Flex Downloads|https://github.com/joshtynjala/astra-flex/downloads]]. If you need a SWC compatible with Flex 3.5, you should download [[astra-flex-2010-1.zip|https://github.com/downloads/joshtynjala/astra-flex/astra-flex-2010-1.zip]]. Future builds of Astra Flex will only target Flex 4.x and beyond.
 
-Unlike previous releases of Astra Flex, there is a [[defaults.css file|http://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf68cf9-7ffe.html#WS2db454920e96a9e51e63e3d11c0bf69084-7a00]] in the project. Including this file in a SWC is Adobe's recommended method for applying default style values to Flex components. MXMLC knows how to automatically find defaults.css in a SWC, so you are highly recommended to create a SWC for Astra Flex instead of using only source code.
+Unlike previous releases of Astra Flex, there is a [[defaults.css file|http://help.adobe.com/en_US/flex/using/WS2db454920e96a9e51e63e3d11c0bf68cf9-7ffe.html#WS2db454920e96a9e51e63e3d11c0bf69084-7a00]] in the project. Including this file in a SWC is Adobe's recommended method for applying default style values to Flex components. MXMLC knows will automatically discover and use defaults.css from a SWC, but not with raw source code, so you need to build a SWC if you intend to simply drop it into your project's library path with no extra setup.
 
 h2. Build Script
 
@@ -8,7 +8,7 @@ You will find an Ant build script, named [[build.xml|https://github.com/joshtynj
 
 To customize the location of the Flex SDK on your computer, you will need to create a file named sdk.local.properties. There, you can override the property @flexsdk.root@.
 
-To build the SWC, simply run @ant@ from the command line at the root of the source tree. It should automatically find build.xml. If you want to build documentation and examples too, run @ant build-all@ instead.
+To build the SWC, simply run @ant@ from the command line at the root of the project tree. Ant should automatically find build.xml and run the default target. If you want to build documentation and examples too, run @ant build-all@ instead.
 
 h2. Flex Library Project
 
