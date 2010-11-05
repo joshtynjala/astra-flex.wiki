@@ -12,11 +12,11 @@ h2. Examples
 
 h2. Other Content
 
-The following content relates to Astra Flex 1.4, as released on the Yahoo! Developer Network. It is included here because it may still be relevant.
+The following content relates to Astra Flex 1.4, as released on the [[Yahoo! Developer Network|http://developer.yahoo.com/flash/]]. It is included here because it may still be relevant.
 
 h3. Documentation
   * [[Getting Started articles|http://developer.yahoo.com/flash/astra-flex/]]
-  * [[Astra Flex 1.4 ActionScript 3 Class Reference.|http://developer.yahoo.com/flash/astra-flex/classreference/]]
+  * [[Astra Flex 1.4 ActionScript 3 Class Reference|http://developer.yahoo.com/flash/astra-flex/classreference/]]
 
 h3. Examples
   * [[AutoCompleteManager examples|http://developer.yahoo.com/flash/astra-flex/autocompletemanager/examples.html]]
